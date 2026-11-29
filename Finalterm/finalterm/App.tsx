@@ -20,7 +20,9 @@ const Stack = createNativeStackNavigator<RootStackParamList>();
 export default function App() {
   return (
     <SafeAreaProvider>
-      <Provider store={store}> // Câu 9 b
+      <Provider store={store}>
+        {" "}
+        {/*  Câu 9 b */}
         <NavigationContainer>
           <Stack.Navigator initialRouteName="Home">
             <Stack.Screen
@@ -34,7 +36,7 @@ export default function App() {
               options={{ title: "Chi tiết" }}
             />
             <Stack.Screen
-              name="Home"
+              name="Cart"
               component={CartScreens}
               options={{ title: "Giỏ hàng" }}
             />
